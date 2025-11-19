@@ -19,7 +19,7 @@ import (
 )
 
 var (
-	xsltDir      = `E:\PRUEBA XML\Cade_Original3_3`
+	xsltDir      = `..\Cade_Original3_3`
 	xsltFile     = `cadenaoriginal 3_3.xslt`
 	xmlFolder    = `..\3_3`
 	maxParalelos = 10 // Número de archivos a procesar simultáneamente
